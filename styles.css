@@ -1,0 +1,64 @@
+body {
+    background-color:black;
+}
+
+.header {
+    /* border-radius: 9px;
+    border-style: double; */
+    height: 52px;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 52px; 
+    background-image: linear-gradient(black, red);
+    font-family:'Times New Roman', Times, serif;
+}
+
+/* FONT FAMILY SHOULD BE CHANGED FOR TITLE AND NAMES */
+
+h2 {
+    background-image: no-repeat;
+}
+
+.anneName {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    height: 12rem;
+    width: 100%;
+    text-align: start;
+    color: white;
+    font-size: 12rem;
+}
+
+/* LAST NAME POSITION NEEDS TO BE UPDATED */
+.riceName {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    height: 12rem;
+    width: 100%;
+    text-align: right;
+    color: white;
+    font-size: 12rem;
+}
+
+/* .catPics {
+    flex: auto ;
+    height: 20%;
+    width: 20%;
+} */
+
+.topBit {
+    color:white;
+    width: 100px;
+    height: 100px;
+    font-size: 30px;
+    object-position: 10px, 20px;
+}
+
+.bottomBit {
+    color: yellow; 
+    font-size: 200px;
+}
+
+/* .petTwo {
+    height: 20%;
+    width: 20%;
+} */
